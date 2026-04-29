@@ -46,6 +46,6 @@ Here are some example outputs from the analysis (add screenshots in `images/` fo
 - Deploy as a web app for interactive usage.  
 
 ## 👨‍💻 Author
-**Aritra Das**  
-- [LinkedIn](https://www.linkedin.com/in/aritra-das-9a6367284)  
-- [GitHub](https://github.com/Aritrraa)  
+**Satyam  Sanjeev**  
+- [LinkedIn](https://www.linkedin.com/in/)  
+- [GitHub](https://github.com/isatyamsanjeev)  
